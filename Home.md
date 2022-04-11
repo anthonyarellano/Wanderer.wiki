@@ -8,3 +8,5 @@ Wanderer is an Airbnb clone designed to be a place for people to either host or 
 [User Stories](https://github.com/badjub1es/Wanderer/wiki/User-Stories)
 
 [Database Schema](https://github.com/badjub1es/Wanderer/wiki/Database-Schema)
+
+[Wire Frames](https://github.com/badjub1es/Wanderer/wiki/Wireframes)
