@@ -21,3 +21,8 @@ Wanderer is intended to be a near copy of Airbnb; these wireframes represent tha
 # Create Listings
 - Will strongly reminisce the signup styling with added options for database requirements. 
 
+# Create Reservation
+![list](https://user-images.githubusercontent.com/24263351/162831890-7bbf1d6a-49b1-4424-a6b7-decf9a0f58ba.PNG)
+
+
+
