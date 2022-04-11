@@ -9,4 +9,7 @@ As a logged in user :
 * Update - I'd like to be able to update the details of my listing as desired. 
 * Delete - I'd like to be able to delete my listing when I want to stop offering it on the website. 
 
+As an un-authenticated user : 
+* Read - I'd like to be able to browse the listings available on the website. 
+
 # Reservations
