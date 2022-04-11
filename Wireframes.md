@@ -14,3 +14,8 @@ Wanderer is intended to be a near copy of Airbnb; these wireframes represent tha
 - Will initially show listings in this card manor until bonus search and google maps api is implemented. 
 ![homepage](https://user-images.githubusercontent.com/24263351/162830626-6f0689cd-efd2-41fd-bf86-31a05553aedf.PNG)
 
+# Listings
+![listing](https://user-images.githubusercontent.com/24263351/162831448-adaaa061-3d9b-4b7e-9bd0-56f0af49eb67.PNG)
+![Capture](https://user-images.githubusercontent.com/24263351/162831452-ac0f7fa4-853b-47e7-ab2f-56f7ef3d3d2d.PNG)
+
+
