@@ -1,0 +1,1 @@
+Wanderer is intended to be a near copy of Airbnb; these wireframes represent that goal. 
