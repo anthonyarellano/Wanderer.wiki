@@ -1,6 +1,6 @@
 Welcome to the Wanderer wiki!
 
-Wanderer is an Airbnb clone designed to be a place for people to either host or rent properties for vacation or any other travel purpose. 
+Wanderer is an Airbnb adjacent app designed to be a place for people to either host and rent properties for vacation or any other travel purpose. 
 
 ![Capture](https://user-images.githubusercontent.com/24263351/164356702-6cc0d09a-d1e9-4bcd-955d-2c6b12e5b320.PNG)
 
